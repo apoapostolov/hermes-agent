@@ -1,0 +1,17 @@
+name: better-prompter
+repo: https://github.com/apoapostolov/hermes-agent-awesome-plugins
+sha: 5417ea489aafee4217fc917f5c9bbaadaa72bcf6
+subdir: public/better-prompter
+description: "Adds a Steer button to the composer that sends the draft into the running turn through the plugin SDK."
+maintainer: apoapostolov
+tier: community
+category: desktop
+docs_url: https://github.com/apoapostolov/hermes-agent-awesome-plugins/tree/main/public/better-prompter
+version: "1.0.0"
+image: https://raw.githubusercontent.com/apoapostolov/hermes-agent-awesome-plugins/5417ea489aafee4217fc917f5c9bbaadaa72bcf6/public/better-prompter/docs/hero.png
+platforms: []
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
